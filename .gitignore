@@ -1,0 +1,11 @@
+# Node
+node_modules/
+dist/
+.env
+
+# Go
+backend/uploads/
+backend/*.exe
+
+# OS
+.DS_Store
